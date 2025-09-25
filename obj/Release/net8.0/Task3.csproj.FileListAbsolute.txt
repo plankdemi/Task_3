@@ -31,8 +31,5 @@
 /home/vladas/Projects/Task3/Task3/obj/Release/net8.0/Task3.pdb
 /home/vladas/Projects/Task3/Task3/obj/Release/net8.0/Task3.genruntimeconfig.cache
 /home/vladas/Projects/Task3/Task3/obj/Release/net8.0/ref/Task3.dll
-/home/vladas/Projects/Task3/Task3/bin/Release/net8.0/publish/web.config
-/home/vladas/Projects/Task3/Task3/bin/Release/net8.0/publish/appsettings.Development.json
-/home/vladas/Projects/Task3/Task3/bin/Release/net8.0/publish/appsettings.json
-/home/vladas/Projects/Task3/Task3/bin/Release/net8.0/publish/Task3.deps.json
-/home/vladas/Projects/Task3/Task3/bin/Release/net8.0/publish/Task3.runtimeconfig.json
+/home/vladas/Projects/Task3/Task3/obj/Release/net8.0/Task3.sourcelink.json
+/home/vladas/Projects/Task3/Task3/bin/Release/net8.0/web.config

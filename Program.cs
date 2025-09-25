@@ -13,7 +13,9 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-
+app.MapGet("/", () => Results.Text(
+    "API is running. Try /vladislavas_baradulinas_gmail_com?x=4&y=3", "text/plain"));
+    
 app.MapGet("/vladislavas_baradulinas_gmail_com", (string x, string y) =>
 {
     if (!long.TryParse(x, NumberStyles.None, CultureInfo.InvariantCulture, out var a) ||
