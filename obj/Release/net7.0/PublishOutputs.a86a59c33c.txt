@@ -1,0 +1,12 @@
+/home/vladas/Projects/Task3/Task3/publish/Task3
+/home/vladas/Projects/Task3/Task3/publish/appsettings.Development.json
+/home/vladas/Projects/Task3/Task3/publish/appsettings.json
+/home/vladas/Projects/Task3/Task3/publish/Task3.dll
+/home/vladas/Projects/Task3/Task3/publish/Task3.deps.json
+/home/vladas/Projects/Task3/Task3/publish/Task3.runtimeconfig.json
+/home/vladas/Projects/Task3/Task3/publish/Task3.pdb
+/home/vladas/Projects/Task3/Task3/publish/Microsoft.AspNetCore.OpenApi.dll
+/home/vladas/Projects/Task3/Task3/publish/Microsoft.OpenApi.dll
+/home/vladas/Projects/Task3/Task3/publish/Swashbuckle.AspNetCore.Swagger.dll
+/home/vladas/Projects/Task3/Task3/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/vladas/Projects/Task3/Task3/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
