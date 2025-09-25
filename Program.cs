@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.Numerics;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddEndpointsApiExplorer();
@@ -15,11 +16,11 @@ app.UseHttpsRedirection();
 
 app.MapGet("/", () => Results.Text(
     "API is running. Try /vladislavas_baradulinas_gmail_com?x=4&y=3", "text/plain"));
-    
+
 app.MapGet("/vladislavas_baradulinas_gmail_com", (string x, string y) =>
 {
-    if (!long.TryParse(x, NumberStyles.None, CultureInfo.InvariantCulture, out var a) ||
-        !long.TryParse(y, NumberStyles.None, CultureInfo.InvariantCulture, out var b))
+    if (!BigInteger.TryParse(x, NumberStyles.None, CultureInfo.InvariantCulture, out BigInteger a) ||
+        !BigInteger.TryParse(y, NumberStyles.None, CultureInfo.InvariantCulture, out BigInteger b))
     {
         return "NaN";
     }
@@ -41,9 +42,9 @@ app.MapGet("/vladislavas_baradulinas_gmail_com", (string x, string y) =>
 app.Run();
 
 
-long FindGCD(long a, long b)
+BigInteger FindGCD(BigInteger a, BigInteger b)
 {
-    long higherNum, lowerNum, remainder = -1;
+    BigInteger higherNum, lowerNum, remainder = -1;
     if (a >= b)
     {
         higherNum = a;
@@ -74,7 +75,8 @@ long FindGCD(long a, long b)
 
 
 }
-long FindLCM(long a, long b, long GCD)
+BigInteger FindLCM(BigInteger a, BigInteger b, BigInteger GCD)
 {
+
     return (a * b) / GCD;
 }
